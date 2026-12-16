@@ -45,7 +45,7 @@ jobs:
           persist-credentials: false
 
       - name: "运行分析"
-        uses: ossf/scorecard-action@4eaacf0543bb3f2c246792bd56e8cdeffafb205a # v2.4.3
+        uses: ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5 # v2.6.0
         with:
           results_file: results.sarif
           results_format: sarif
@@ -63,7 +63,7 @@ jobs:
           #   - `publish_results` 将始终设置为 `false`，
           #     无论在此处输入的值如何。
           publish_results: true
-          
+
 
           # (可选) 如果您有标记为 export-ignore 的文件的 .gitattributes，请取消注释 file_mode
           # file_mode: git
